@@ -27,13 +27,13 @@ bool placeMarker(int slot){
 int winner(){
     //rows checking
     for(int i=0;i<3;i++){
-        if(board[i][0]==board[i][1]==board[i][2]){
+        if(board[i][0]==board[i][1] && board[i][1]==board[i][2]){
             return currentPlayer;
         }
 
      //cols checking
      for(int i=0;i<3;i++){
-        if(board[0][i]==board[1][i]==board[2][i]){
+        if(board[0][i]==board[1][i] && board[1][i]==board[2][i]){
             return currentPlayer;
         }
      } 
@@ -122,4 +122,5 @@ void game(){
 int main(){
     cout<<"::Tic-Tac-Toe::"<<endl;
     game();
+
 }
